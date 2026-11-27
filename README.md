@@ -69,5 +69,4 @@ Select the desired combination when prompted.
 Run all project tests:
 
 python -m pytest tests/ -v
-python -m pytest tests/ -v
 
